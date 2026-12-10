@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":11.44,"west":123.06,"north":11.45,"east":123.07},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4230249313",11.4406,123.06829,"","amenity/clinic"],["node/3933920734",11.44641,123.06303,"Solar Dryer","power/solar"]]}

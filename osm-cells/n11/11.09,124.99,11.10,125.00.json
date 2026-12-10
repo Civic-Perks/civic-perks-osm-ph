@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":11.09,"west":124.99,"north":11.1,"east":125},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5464903652",11.09362,124.99025,".","amenity/community_centre"],["way/246083723",11.09692,124.99009,"","leisure/swimming_pool"]]}

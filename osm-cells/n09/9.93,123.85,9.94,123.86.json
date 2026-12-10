@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":9.93,"west":123.85,"north":9.94,"east":123.86},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10920750592",9.93918,123.8585,"","amenity/ferry_terminal"],["way/914473632",9.93991,123.85785,"","man_made/pier"]]}

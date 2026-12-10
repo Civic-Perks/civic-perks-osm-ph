@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":11.6,"west":123.34,"north":11.61,"east":123.35},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7129706389",11.60718,123.34652,"","amenity/ferry_terminal"],["way/249185847",11.60782,123.34722,"Ferry Ticket Office","building/yes"]]}

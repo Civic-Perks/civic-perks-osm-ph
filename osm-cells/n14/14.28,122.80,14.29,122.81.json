@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":14.28,"west":122.8,"north":14.29,"east":122.81},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1271040067",14.28816,122.80104,"UPMC Air strip","aeroway/aerodrome"],["way/280265583",14.28863,122.80287,"","aeroway/runway"]]}

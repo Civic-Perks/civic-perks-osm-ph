@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":10.01,"west":125.5,"north":10.02,"east":125.51},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10941749036",10.01154,125.50377,"Roxas","amenity/ferry_terminal"],["way/1177834258",10.01154,125.50377,"","man_made/pier"]]}

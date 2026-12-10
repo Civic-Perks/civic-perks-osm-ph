@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":12.34,"west":121.39,"north":12.35,"east":121.4},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5620825490",12.34052,121.39759,"","tourism/camp_site"],["way/4252870",12.34512,121.39927,"Soguicay Island","natural/coastline"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":11.21,"west":124.38,"north":11.22,"east":124.39},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10210792917",11.21095,124.38968,"Van Terminal","amenity/bus_station"],["way/924646365",11.21117,124.38917,"","man_made/pier"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":10.45,"west":123.69,"north":10.46,"east":123.7},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4945683021",10.45892,123.69491,"","amenity/atm"],["way/1382936536",10.45913,123.69428,"","amenity/security_booth"]]}

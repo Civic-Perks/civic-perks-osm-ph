@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":11.22,"west":124.01,"north":11.23,"east":124.02},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4438450689",11.22357,124.01025,"DAR","amenity/fuel"],["way/426077633",11.22522,124.01743,"","amenity/sanitary_dump_station"]]}

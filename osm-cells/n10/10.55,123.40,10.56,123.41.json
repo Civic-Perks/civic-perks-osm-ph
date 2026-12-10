@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":10.55,"west":123.4,"north":10.56,"east":123.41},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/410401257",10.55037,123.40867,"Health Center","amenity/clinic"],["node/410401272",10.55992,123.40557,"CHAPEL","amenity/place_of_worship"]]}

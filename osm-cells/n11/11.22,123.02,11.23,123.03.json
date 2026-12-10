@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":11.22,"west":123.02,"north":11.23,"east":123.03},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4189850586",11.22095,123.02937,"","amenity/school"],["way/814502695",11.22311,123.02002,"Ferraris Elementary School","amenity/school"]]}

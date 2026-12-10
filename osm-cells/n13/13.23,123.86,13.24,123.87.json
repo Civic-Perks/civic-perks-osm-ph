@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":13.23,"west":123.86,"north":13.24,"east":123.87},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/47345719",13.23946,123.86762,"Embarcadero de Sula","man_made/pier"],["node/602899739",13.23965,123.86799,"","amenity/ferry_terminal"]]}
